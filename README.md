@@ -1,2 +1,2 @@
-Halla AbuSada - ROS 2 % AI Training Course
+Halla AbuSada - ROS 2 & AI Training Course
  
